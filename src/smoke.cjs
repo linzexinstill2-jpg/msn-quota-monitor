@@ -48,7 +48,7 @@ async function verify({windows,hub,root,publish,adapter}){
  await manager.webContents.executeJavaScript('window.quota.autostart()');check('autostart toggles off',await manager.webContents.executeJavaScript("window.quota.state().then(s=>s.autoStart===false)"));
  for(const [mode,w]of windows){await manager.webContents.executeJavaScript(`window.quota.show(${JSON.stringify(mode)})`);await new Promise(r=>setTimeout(r,200));try{const png=await w.webContents.capturePage();fs.writeFileSync(path.join(root,`${mode}.png`),png.toPNG());checks.push(mode+' screenshot');}catch{checks.push(mode+' screenshot unavailable');}}
  check('card drag surface',await card.webContents.executeJavaScript("getComputedStyle(document.querySelector('.surface')).getPropertyValue('-webkit-app-region')==='drag'"));
- check('card controls clickable',await card.webContents.executeJavaScript("document.querySelectorAll('.window-controls button').length===3 && getComputedStyle(document.querySelector('.window-controls')).getPropertyValue('-webkit-app-region')==='no-drag'"));
+ check('card controls clickable',await card.webContents.executeJavaScript("document.querySelectorAll('.window-controls button').length===4 && getComputedStyle(document.querySelector('.window-controls')).getPropertyValue('-webkit-app-region')==='no-drag'"));
  const capture=await card.webContents.capturePage();check('transparent corner',capture.toBitmap()[3]===0);
  await card.webContents.executeJavaScript("window.windowControls.invoke('maximize')");await new Promise(r=>setTimeout(r,300));check('maximize',card.isMaximized());
  await card.webContents.executeJavaScript("window.windowControls.invoke('maximize')");await new Promise(r=>setTimeout(r,300));check('restore',!card.isMaximized());
