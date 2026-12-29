@@ -2,7 +2,15 @@
 
 一个轻量、可置顶、低边框玻璃质感的 Electron 桌面额度监控工具。既可同时展示 **Codex + Gemini / Antigravity** 双平台额度，也支持一键切换为 **单 Codex 紧凑模式**——选择单 Codex 后会彻底移除 Gemini 行并自动收紧悬浮窗高度，不占多余屏幕空间。
 
-> **隐私声明**：本仓库不包含任何真实账号、Cookie、Token、本地路径或运行数据库；所有凭据仅在用户本机通过 Electron `safeStorage` 加密保存。
+> **隐私声明**：本仓库不包含任何真实账号、Cookie、Token、本地路径或运行数据库；所有凭据仅在用户本机通过 Electron `safeStorage` 加密保存。以下截图均来自纯虚构 `--smoke` 测试数据。
+
+## 效果预览（虚构演示数据）
+
+| 双平台迷你胶囊（Codex + Gemini） | 单 Codex 紧凑胶囊（隐藏 Gemini 行） |
+| :---: | :---: |
+| ![Dual Mini](docs/mini-dual.png) | ![Codex Only Mini](docs/mini-codex-only.png) |
+
+![Codex Only Manager](docs/manager-codex-only.png)
 
 ## 核心亮点
 
