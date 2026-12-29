@@ -1,0 +1,18 @@
+{
+  "name": "msn-quota-monitor",
+  "version": "1.0.0",
+  "description": "Lightweight Electron floating quota monitor for Codex (with single-Codex compact mode) and optional Gemini/Antigravity dual view.",
+  "main": "src/app.cjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke",
+    "check": "node scripts/check-syntax.mjs"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self' data:">
+  <title>AI 额度监控</title>
+  <link rel="stylesheet" href="view.css">
+</head>
+<body>
+  <div class="surface">
+    <header class="topbar">
+      <div class="topbar-left">
+        <strong class="overview-title">额度总览</strong>
+        <span id="accountTitle" class="topbar-subtitle">用量与切号</span>
+        <span class="live-pill" title="服务连接正常" aria-hidden="true"><span class="live-dot"></span></span>
+      </div>
+      <nav class="topbar-actions" aria-label="窗口快捷操作">
+        <button id="pinBtn" class="icon-circle" type="button" title="展开迷你悬浮胶囊" aria-label="展开迷你悬浮胶囊"></button>
+        <button id="hide" class="icon-circle" type="button" title="收起窗口" aria-label="收起窗口"></button>
+      </nav>
+    </header>
+
+    <div id="notice" hidden><span id="noticeText" role="status" aria-live="polite"></span><button id="noticeClose" type="button" aria-label="关闭提示" title="关闭提示">×</button></div>
+    <main id="content"></main>
+    <section id="settingsDrawer" class="settings-drawer" hidden aria-label="设置与操作"></section>
+    <footer id="tools" class="bottom-bar"></footer>
+  </div>
+  <script src="ui-helpers.cjs"></script>
+  <script src="view.cjs"></script>
+  <script src="ag-view.cjs"></script>
+</body>
+</html>

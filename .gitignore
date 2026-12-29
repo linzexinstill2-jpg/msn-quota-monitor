@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+*.asar
+*.log
+private-data/
+vault/
+preferences.json
+gemini-accounts.json
+gemini-account-seed.json
+antigravity-ide-bindings.json
+quota-reset-notifications.json
+.env
+.env.*
